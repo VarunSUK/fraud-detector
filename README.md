@@ -721,7 +721,6 @@ We welcome contributions! Please follow these steps:
 - [Custom Models](examples/custom-models.md)
 
 ### Community
-- [GitHub Discussions](https://github.com/VarunSUK/fraud-detector/discussions)
 - [Issue Tracker](https://github.com/VarunSUK/fraud-detector/issues)
 - [Wiki](https://github.com/VarunSUK/fraud-detector/wiki)
 
@@ -741,8 +740,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Documentation**: Check the [docs/](docs/) directory
 - **Issues**: Open an issue on [GitHub](https://github.com/VarunSUK/fraud-detector/issues)
-- **Discussions**: Join the [GitHub Discussions](https://github.com/VarunSUK/fraud-detector/discussions)
-- **Email**: [your-email@example.com](mailto:your-email@example.com)
 
 ---
 

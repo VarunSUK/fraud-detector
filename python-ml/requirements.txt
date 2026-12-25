@@ -20,6 +20,7 @@ redis==5.0.1
 # Development and testing
 pytest==7.4.3
 pytest-cov==4.1.0
+httpx==0.28.1  # required by fastapi.testclient in tests/test_serve.py
 black==23.11.0
 flake8==6.1.0
 
